@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WED ME GOOD</title>
+
+
+    <!-- MY CSS STYLES -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- BOOTSTRAP CSS CDN -->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+      <!-- FONT -->
+       <link rel="preconnect" href="https://fonts.googleapis.com">
+       <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+       <link href="https://fonts.googleapis.com/css2?family=Advent+Pro:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+       <!-- LINK SWIPER 1 CSS -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+</head>
+<body>
+        <!-- SECTION 1 - NAVBAR -->
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid">
+                
+                <!-- WEBSITE LOGO -->
+                <a class="navbar-brand" href="#">
+                    <img src="images/logo.png" alt="websitelogo" >
+                </a>
+                
+                <!-- HAMBURGER MENU -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <!-- NAVBAR CONTENTS -->
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#">Venues</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#">Gallery</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#">Contact</a>
+                        </li>
+                    </ul>
+
+                    <!-- SEARCH BUTTON  -->
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Search" aria-labelearch"/>
+                        <button class="btn btn-outline-success" type="submit">Search</button>
+                    </form>
+
+                    <!-- LOGIN BUTTON -->
+                     <button class="login-button">Login</button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- SECTION 2-->
+        <div class="container-fluid second-container">
+            <div class="home">
+
+                <!-- HEADING -->
+                <h1 class="first-heading">Your Wedding, Your Way</h1>
+
+                <!-- FIRST PARAGRAPH -->
+                <p class="first-para">Find the best wedding vendors with thousands of trusted reviews</p>
+
+                <!-- SECOND PARAGRAPH -->
+                <p class="second-para">Popular Searches: Wedding Photographers in India | Bridal Makeup Artists in IndiaWedding | Cards in India | Wedding Venues in India</p>
+                
+                <div class="three-contents">
+                    <!-- INPUT FIELDS -->
+                    <div class="first-input">
+                        <input type="text" placeholder="Search Venue">
+                    </div>
+                    <div class="second-input">
+                        <input type="text" placeholder="Search City">
+                    </div>
+
+                    <!-- GET STARTED BUTTON -->
+                    <div class="button">
+                        <button>Get Started</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+         
+        <!-- SECTION 3--> 
+        
+        <div class="container third-container">
+            <h3>Popular Venue Searches</h3>
+
+            <!-- 1st SWIPER -->
+            <div #swiperRef="" class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                        <img class="img-fluid image" src="images/bengaluru.jpg">
+                        <div class="slide-text">
+                            <h3>Bengaluru Venue</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita similique saepe, reiciendis aperiam illo ipsa</p>
+                        </div>
+                  </div>
+                  <div class="swiper-slide">
+                        <img class="img-fluid image" src="images/mumbai.jpg">
+                        <div class="slide-text">
+                            <h3>Mumbai Venue</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita similique saepe, reiciendis aperiam illo ipsa</p>
+                        </div>
+                  </div>
+                  <div class="swiper-slide">
+                      <img class="img-fluid image" src="images/francisco.jpg">
+                      <div class="slide-text">
+                          <h3>Francisco Venue</h3>
+                          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita similique saepe, reiciendis aperiam illo ipsa</p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <img class="img-fluid image" src="images/california.jpg">
+                        <div class="slide-text">
+                            <h3>California Venue</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita similique saepe, reiciendis aperiam illo ipsa</p>
+                        </div>
+                    </div>                  
+                    <div class="swiper-slide">
+                          <img class="img-fluid image" src="images/florida.jpg">
+                          <div class="slide-text">
+                              <h3>Florida Venue</h3>
+                              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita similique saepe, reiciendis aperiam illo ipsa</p>
+                          </div>
+                    </div>
+                </div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+              </div>
+            
+        </div>
+
+        <!-- SECTION 4--> 
+        <div class="container fourth-container">
+            <h3>Wedding Categories</h3>
+            <div class="row row1 g-4">
+                <div class="col-6 col-md-6  sub-section sub-section1">
+                    <div class="text-container">
+                        <h3>Venues</h3>
+                        <p>Banquet Hall | Farmhouse | Lawn</p>
+                    </div>
+                    <div class="image-container">
+                        <img src="images/venues.jpg" alt="">
+                    </div>
+                </div>
+                <div class="col-6 col-md-6  sub-section sub-section2">
+                    <div class="text-container">
+                        <h3>Bridal Wear</h3>
+                        <p>Bridal Lehengas | Kanjeevaram | Saree
+                        </p>
+                    </div>
+                    <div class="image-container">
+                        <img src="images/bridal-wear.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="row row2 g-4">
+                <div class="col-6 col-md-6 sub-section sub-section3">
+                    <div class="text-container">
+                        <h3>Wedding Makeup</h3>
+                        <p>Bridal Makeup | Family Makeup</p>
+                    </div>
+                    <div class="image-container">
+                        <img src="images/makeup.jpg" alt="">
+                    </div>
+                </div>
+                <div class="col-6 col-md-6  sub-section sub-section4">
+                    <div class="text-container">
+                        <h3>Photography</h3>
+                        <p>Wedding Shoot | Photoshoot | DSLR</p>
+                    </div>
+                    <div class="image-container">
+                        <img src="images/photographers.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="row row3 g-4">
+                <div class="col-6 col-md-6  sub-section sub-section5">
+                    <div class="text-container">
+                        <h3>Wedding Planner</h3>
+                        <p>Wedding Decoration | Function | Red Carpet</p>
+                    </div>
+                    <div class="image-container">
+                        <img src="images/planning-decor.jpg" alt="">
+                    </div>
+                </div>
+                <div class="col-6 col-md-6  sub-section sub-section6">
+                    <div class="text-container">
+                        <h3>Marriage Hall</h3>
+                        <p>Banquet Hall | Farmhouse | Lawn</p>
+                    </div>
+                    <div class="image-container">
+                        <img src="images/venues (1).jpg" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+         <!-- SECTION 5 -->
+         <div class="container fifth-container">
+            <h3>WMG Inhouse Services</h3>
+            <div class="outer-div">
+                <div class="card" style="width: 35rem;">
+                <img src="images/card-1-img.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                  <h5 class="card-title">Wedsta</h5>
+                  <p class="card-text">WMG At Home, Family Makeup Services</p>
+                  <a href="#" class="btn">KNOW MORE</a>
+                </div>
+              </div>
+              <div class="card" style="width: 35rem;">
+                <img src="images/card-2-img.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                  <h5 class="card-title">Genie Services</h5>
+                  <p class="card-text">Plan your dream wedding in your budget</p>
+                  <a href="#" class="btn">KNOW MORE</a>
+                </div>
+              </div>
+            </div>
+            <div class="outer-div">
+              <div class="card" style="width: 35rem;">
+                <img src="images/card-3-img.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                  <h5 class="card-title">Venue Booking Service</h5>
+                  <p class="card-text">Best Price Guaranteed</p>
+                  <a href="#" class="btn">KNOW MORE</a>
+                </div>
+              </div>
+              <div class="card" style="width: 35rem;">
+                <img src="images/card-4-img.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                  <h5 class="card-title">Destination Wedding</h5>
+                  <p class="card-text">Tours and Trips for Destination Wedding</p>
+                  <a href="#" class="btn">KNOW MORE</a>
+                </div>
+              </div>
+            </div>
+         </div>
+
+         <!-- SECTION 6 -->
+         <div class="container sixth-container">
+            <h3>Fake Wedding Stories</h3>
+            <div class="card-container">
+                <div class="card" style="width: 18rem;">
+                    <img src="images/image1.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                      <h5 class="card-title">Lorem ipsum</h5>
+                      <p class="card-text">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Optio ut quae vel eum adipisci accusamus!</p>
+                    </div>
+                  </div>
+                  <div class="card" style="width: 18rem;">
+                    <img src="images/image2.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                      <h5 class="card-title">Lorem ipsum</h5>
+                      <p class="card-text">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Optio ut quae vel eum adipisci accusamus!</p>
+                    </div>
+                  </div>
+                  <div class="card" style="width: 18rem;">
+                    <img src="images/image3.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                      <h5 class="card-title">Lorem ipsum</h5>
+                      <p class="card-text">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Optio ut quae vel eum adipisci accusamus!</p>
+                    </div>
+                  </div>
+            </div>
+         </div>
+
+        <!-- BOOTSTRAP JS CDN -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+
+        <!-- SWIPER 1 JS -->
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+        
+        <!-- MY JAVASCRIPT -->
+        <script src="script.js"></script>
+</body>
+</html>
+
